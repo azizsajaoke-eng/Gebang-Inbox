@@ -1,0 +1,22 @@
+name = "gebang-inbox"
+main = "src/worker.js"
+compatibility_date = "2026-11-27"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = true
+
+[vars]
+RETENTION_DAYS = "30"
+MAIL_DOMAIN = "ajize.biz.id"
+MAIN_ADDRESS = "utama@ajize.biz.id"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gebang-inbox-db"
+database_id = "28c6a34d-500a-4242-bc2c-4248dec62778"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["17 20 * * *"]
